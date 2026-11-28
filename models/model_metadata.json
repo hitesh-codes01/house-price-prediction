@@ -1,0 +1,30 @@
+{
+  "feature_columns": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude",
+    "BedroomRatio",
+    "RoomsPerPerson"
+  ],
+  "target_unit": "units of $100,000",
+  "params_source": "tuned",
+  "params": {
+    "n_estimators": 100,
+    "min_samples_split": 5,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "max_depth": 20
+  },
+  "test_metrics": {
+    "MAE": 0.3384146474230733,
+    "RMSE": 0.5072769506658903,
+    "R2": 0.8055859866409993
+  },
+  "sklearn_version": "1.9.1",
+  "n_train_rows": 16496
+}
